@@ -8,7 +8,7 @@ Want to just test out the site? [There's a demo map](https://cartes.io/maps/048e
 
 ## Using Cartes.io
 
-You are free to use [Cartes.io](https://cartes.io) and/or it's [API](https://docs.cartes.io/) free of charge. No authentication is required.
+You are free to use [Cartes.io](https://cartes.io) and/or its [API](https://docs.cartes.io/) free of charge. No authentication is required.
 
 [Please consider donating/sponsoring](https://github.com/sponsors/M-Media-Group) the project!
 
@@ -56,7 +56,7 @@ Run tests with `composer test`.
 
 ## Roadmap
 
-The general plan is that this repo will be simplified to containing just the core app and its API, while the frontend will be developed in a seperate repo, [here](https://github.com/M-Media-Group/Cartes.io-Web-App). If you're a frontend developer, please feel free to contribute on that repo to the development of the web-app.
+The general plan is that this repo will be simplified to containing just the core app and its API, while the frontend will be developed in a separate repo, [here](https://github.com/M-Media-Group/Cartes.io-Web-App). If you're a frontend developer, please feel free to contribute on that repo to the development of the web-app.
 
 ## Thanks to
 open-elevation.com - used to get elevation data for a given point
